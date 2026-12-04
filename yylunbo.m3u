@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="2026-12-03 17:38:18" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="列表更新时间",2026-12-03 17:38:18
-https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
-#EXTINF:-1 tvg-name="4K60PSDR-H264-AAC测试" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="4K频道",4K60PSDR-H264-AAC测试
-https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
-#EXTINF:-1 tvg-name="4K60PHLG-HEVC-EAC3测试" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="4K频道",4K60PHLG-HEVC-EAC3测试
-https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/7A4uBLz7A29k8o57bNYEiE.jpg?imageview/4/0/w/400/h/500/q/80" group-title="zonghe", YY用户
 https://mursor.ottiptv.cc/yy/1382851148
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2ry42aGnzFEIIRPHFRmnfA.jpg?imageview/4/0/w/400/h/500/q/80" group-title="zonghe", 二号交通站
